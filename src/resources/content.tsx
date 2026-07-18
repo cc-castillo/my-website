@@ -23,6 +23,11 @@ const social: Social = [
     icon: "email",
     link: `mailto:${person.email}`,
   },
+  {
+    name: "YouTube",
+    icon: "youtube",
+    link: "https://www.youtube.com/@CodingWithCC",
+  },
 ];
 
 const home: Home = {
